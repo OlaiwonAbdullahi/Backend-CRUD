@@ -57,7 +57,7 @@ app.put("/api/product/:id", async (req, res) => {
 
 mongoose
   .connect(
-    "mongodb+srv://olaiwonabdullahi_db_user:uSrDZ1b3KV21NQTr@crudapp.jksva89.mongodb.net/Node-API?appName=crudapp"
+    ""
   )
   .then(() => {
     console.log("Connected to Database!");
